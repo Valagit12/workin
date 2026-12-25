@@ -1,0 +1,527 @@
+# Muscle > part. Each line: name | equipment | other names people search for | t = logged by time | muscles, main one first
+# m machine, c cable, b barbell, d dumbbells, s Smith machine, k kettlebell, w bodyweight, r band, o other
+@Chest > Press
+Chest press machine|m|seated chest press vertical press||Chest,Triceps,Front shoulders
+Plate-loaded chest press|m|iso lateral hammer||Chest,Triceps,Front shoulders
+Wide chest press machine|m|iso lateral hammer||Chest,Triceps,Front shoulders
+Single-arm chest press machine|m|||Chest,Triceps,Front shoulders
+Lying chest press machine|m|horizontal bench press||Chest,Triceps,Front shoulders
+Incline chest press machine|m|||Chest,Triceps,Front shoulders
+Plate-loaded incline press|m|iso lateral hammer||Chest,Triceps,Front shoulders
+Steep incline press machine|m|super incline||Chest,Triceps,Front shoulders
+Decline chest press machine|m|||Chest,Triceps,Front shoulders
+Plate-loaded decline press|m|iso lateral hammer||Chest,Triceps,Front shoulders
+Smith machine bench press|s|||Chest,Triceps,Front shoulders
+Smith machine incline press|s|||Chest,Triceps,Front shoulders
+Smith machine decline press|s|||Chest,Triceps,Front shoulders
+Standing cable chest press|c|||Chest,Triceps,Front shoulders
+Incline cable chest press|c|||Chest,Triceps,Front shoulders
+Single-arm cable chest press|c|||Chest,Triceps,Front shoulders
+Barbell bench press|b|flat bench||Chest,Triceps,Front shoulders
+Incline barbell bench press|b|||Chest,Triceps,Front shoulders
+Decline barbell bench press|b|||Chest,Triceps,Front shoulders
+Wide-grip bench press|b|||Chest,Triceps,Front shoulders
+Paused bench press|b|||Chest,Triceps,Front shoulders
+Reverse-grip bench press|b|||Chest,Triceps,Front shoulders
+Barbell floor press|b|||Chest,Triceps,Front shoulders
+Pin press|b|||Chest,Triceps,Front shoulders
+Board press|b|||Chest,Triceps,Front shoulders
+Dumbbell bench press|d|flat db||Chest,Triceps,Front shoulders
+Incline dumbbell bench press|d|db||Chest,Triceps,Front shoulders
+Decline dumbbell bench press|d|db||Chest,Triceps,Front shoulders
+Neutral-grip dumbbell press|d|hammer db||Chest,Triceps,Front shoulders
+Single-arm dumbbell bench press|d|db||Chest,Triceps,Front shoulders
+Dumbbell floor press|d|db||Chest,Triceps,Front shoulders
+Dumbbell squeeze press|d|hex db||Chest,Triceps,Front shoulders
+Kettlebell floor press|k|||Chest,Triceps,Front shoulders
+Landmine chest press|b|||Chest,Triceps,Front shoulders
+Plate squeeze press|o|svend||Chest,Triceps,Front shoulders
+Push-up|w|press up||Chest,Triceps,Front shoulders
+Knee push-up|w|press up||Chest,Triceps,Front shoulders
+Incline push-up|w|press up||Chest,Triceps,Front shoulders
+Decline push-up|w|press up||Chest,Triceps,Front shoulders
+Wide push-up|w|press up||Chest,Triceps,Front shoulders
+Deficit push-up|w|press up||Chest,Triceps,Front shoulders
+Archer push-up|w|press up||Chest,Triceps,Front shoulders
+Weighted push-up|w|press up||Chest,Triceps,Front shoulders
+Ring push-up|o|trx suspension||Chest,Triceps,Front shoulders
+Band chest press|r|||Chest,Triceps,Front shoulders
+@Chest > Fly
+Pec deck|m|chest fly machine butterfly pectoral flye||Chest,Front shoulders
+Plate-loaded chest fly|m|super fly flye||Chest,Front shoulders
+Cable fly|c|crossover flye||Chest,Front shoulders
+High-to-low cable fly|c|crossover flye||Chest,Front shoulders
+Low-to-high cable fly|c|crossover flye||Chest,Front shoulders
+Single-arm cable fly|c|crossover flye||Chest,Front shoulders
+Lying cable fly|c|flat bench flye||Chest,Front shoulders
+Incline cable fly|c|flye||Chest,Front shoulders
+Dumbbell fly|d|flye db||Chest,Front shoulders
+Incline dumbbell fly|d|flye db||Chest,Front shoulders
+Decline dumbbell fly|d|flye db||Chest,Front shoulders
+Dumbbell pullover|d|db||Chest,Lats
+Ring fly|o|trx suspension flye||Chest,Front shoulders
+Band fly|r|flye crossover||Chest,Front shoulders
+@Chest > Dips
+Chest dip|w|parallel bar||Chest,Triceps,Front shoulders
+Assisted chest dip machine|m|||Chest,Triceps,Front shoulders
+@Back > Pulldowns and pull-ups
+Lat pulldown|m|pull down||Lats,Upper back,Biceps
+Wide-grip lat pulldown|m|pull down||Lats,Upper back,Biceps
+Close-grip lat pulldown|m|pull down v bar||Lats,Upper back,Biceps
+Underhand lat pulldown|m|pull down reverse grip supinated||Lats,Biceps,Upper back
+Neutral-grip lat pulldown|m|pull down||Lats,Upper back,Biceps
+Single-arm lat pulldown|m|pull down||Lats,Upper back,Biceps
+Plate-loaded lat pulldown|m|pull down iso lateral hammer front||Lats,Upper back,Biceps
+Plate-loaded wide pulldown|m|pull down iso lateral hammer||Lats,Upper back,Biceps
+Kneeling cable pulldown|c|pull down lat||Lats,Upper back,Biceps
+Straight-arm pulldown|c|pull down lat prayer||Lats
+Pullover machine|m|lat nautilus||Lats,Chest
+Plate-loaded pullover|m|lat||Lats,Chest
+Assisted pull-up machine|m|||Lats,Upper back,Biceps
+Assisted chin-up machine|m|||Lats,Biceps,Upper back
+Band-assisted pull-up|r|||Lats,Upper back,Biceps
+Pull-up|w|||Lats,Upper back,Biceps
+Chin-up|w|||Lats,Biceps,Upper back
+Neutral-grip pull-up|w|||Lats,Upper back,Biceps
+Wide-grip pull-up|w|||Lats,Upper back,Biceps
+Weighted pull-up|w|||Lats,Upper back,Biceps
+Weighted chin-up|w|||Lats,Biceps,Upper back
+Negative pull-up|w|eccentric||Lats,Upper back,Biceps
+Scapular pull-up|w|||Upper back,Lats
+Muscle-up|w|||Lats,Chest,Triceps,Front shoulders,Biceps
+Band lat pulldown|r|pull down||Lats,Upper back,Biceps
+@Back > Rows
+Seated row machine|m|||Upper back,Lats,Rear shoulders,Biceps
+Chest-supported row machine|m|||Upper back,Lats,Rear shoulders,Biceps
+Single-arm row machine|m|||Upper back,Lats,Rear shoulders,Biceps
+Plate-loaded row|m|iso lateral hammer||Upper back,Lats,Rear shoulders,Biceps
+Plate-loaded low row|m|iso lateral hammer||Upper back,Lats,Rear shoulders,Biceps
+Plate-loaded high row|m|iso lateral hammer||Upper back,Lats,Rear shoulders,Biceps
+Plate-loaded underhand row|m|iso lateral hammer dy||Upper back,Lats,Rear shoulders,Biceps
+Plate-loaded incline row|m|lever||Upper back,Lats,Rear shoulders,Biceps
+T-bar row machine|m|||Upper back,Lats,Rear shoulders,Biceps
+Chest-supported T-bar row|m|||Upper back,Lats,Rear shoulders,Biceps
+Seated cable row|c|||Upper back,Lats,Rear shoulders,Biceps
+Wide-grip cable row|c|||Upper back,Lats,Rear shoulders,Biceps
+Close-grip cable row|c|v bar||Upper back,Lats,Rear shoulders,Biceps
+Single-arm cable row|c|||Upper back,Lats,Rear shoulders,Biceps
+Standing cable row|c|||Upper back,Lats,Rear shoulders,Biceps
+High cable row|c|||Upper back,Lats,Rear shoulders,Biceps
+Barbell row|b|bent over||Upper back,Lats,Rear shoulders,Biceps,Lower back
+Underhand barbell row|b|yates reverse grip||Upper back,Lats,Rear shoulders,Biceps,Lower back
+Pendlay row|b|||Upper back,Lats,Rear shoulders,Biceps,Lower back
+Seal row|b|||Upper back,Lats,Rear shoulders,Biceps
+Landmine row|b|t bar||Upper back,Lats,Rear shoulders,Biceps,Lower back
+Single-arm landmine row|b|meadows||Upper back,Lats,Rear shoulders,Biceps
+Smith machine row|s|||Upper back,Lats,Rear shoulders,Biceps
+Single-arm dumbbell row|d|db||Upper back,Lats,Rear shoulders,Biceps
+Bent-over dumbbell row|d|db||Upper back,Lats,Rear shoulders,Biceps,Lower back
+Chest-supported dumbbell row|d|incline db||Upper back,Lats,Rear shoulders,Biceps
+Renegade row|d|db||Upper back,Lats,Rear shoulders,Biceps,Abs,Obliques
+Kettlebell row|k|||Upper back,Lats,Rear shoulders,Biceps
+Inverted row|w|australian bodyweight||Upper back,Lats,Rear shoulders,Biceps
+Ring row|o|trx suspension||Upper back,Lats,Rear shoulders,Biceps
+Band row|r|||Upper back,Lats,Rear shoulders,Biceps
+@Back > Deadlifts
+Deadlift|b|conventional||Glutes,Hamstrings,Lower back,Traps,Forearms
+Sumo deadlift|b|||Glutes,Quads,Inner thighs,Lower back,Traps
+Trap bar deadlift|b|hex||Quads,Glutes,Hamstrings,Lower back,Traps
+Deficit deadlift|b|||Glutes,Hamstrings,Lower back,Traps,Forearms
+Snatch-grip deadlift|b|||Glutes,Hamstrings,Lower back,Traps,Forearms
+Rack pull|b|block||Glutes,Lower back,Traps,Forearms
+Deadlift machine|m|plate loaded lever||Glutes,Hamstrings,Lower back,Traps,Forearms
+Smith machine deadlift|s|||Glutes,Hamstrings,Lower back,Traps,Forearms
+Dumbbell deadlift|d|db||Glutes,Hamstrings,Lower back,Traps,Forearms
+Kettlebell deadlift|k|||Glutes,Hamstrings,Lower back,Traps,Forearms
+@Back > Shrugs
+Shrug machine|m|traps||Traps
+Barbell shrug|b|traps||Traps,Forearms
+Behind-the-back barbell shrug|b|traps||Traps,Forearms
+Trap bar shrug|b|traps hex||Traps,Forearms
+Dumbbell shrug|d|traps db||Traps,Forearms
+Smith machine shrug|s|traps||Traps
+Cable shrug|c|traps||Traps,Forearms
+@Back > Lower back
+Back extension machine|m|lower back||Lower back,Glutes,Hamstrings
+Back extension|w|hyperextension roman chair 45 degree||Lower back,Glutes,Hamstrings
+Weighted back extension|w|hyperextension roman chair||Lower back,Glutes,Hamstrings
+Reverse hyper machine|m|hyperextension||Glutes,Lower back,Hamstrings
+Reverse hyperextension|w|||Glutes,Lower back,Hamstrings
+Good morning|b|||Hamstrings,Lower back,Glutes
+Seated good morning|b|||Lower back,Glutes,Hamstrings
+Superman|w|||Lower back,Glutes,Hamstrings
+@Back > Neck
+4-way neck machine|m|||Neck
+Neck curl|o|plate flexion||Neck
+Neck extension|o|plate harness||Neck
+@Shoulders > Press
+Shoulder press machine|m|overhead||Front shoulders,Side shoulders,Triceps
+Plate-loaded shoulder press|m|iso lateral hammer overhead||Front shoulders,Side shoulders,Triceps
+Single-arm shoulder press machine|m|overhead||Front shoulders,Side shoulders,Triceps
+Viking press machine|m|overhead||Front shoulders,Side shoulders,Triceps
+Smith machine shoulder press|s|overhead||Front shoulders,Side shoulders,Triceps
+Cable shoulder press|c|overhead||Front shoulders,Side shoulders,Triceps
+Overhead press|b|ohp military standing shoulder||Front shoulders,Side shoulders,Triceps
+Seated barbell shoulder press|b|overhead military||Front shoulders,Side shoulders,Triceps
+Push press|b|||Front shoulders,Side shoulders,Triceps,Quads
+Behind-the-neck press|b|||Front shoulders,Side shoulders,Triceps
+Z press|b|seated floor||Front shoulders,Side shoulders,Triceps
+Landmine press|b|||Front shoulders,Triceps,Chest
+Dumbbell shoulder press|d|overhead db seated||Front shoulders,Side shoulders,Triceps
+Standing dumbbell shoulder press|d|overhead db||Front shoulders,Side shoulders,Triceps
+Single-arm dumbbell shoulder press|d|overhead db||Front shoulders,Side shoulders,Triceps
+Arnold press|d|db||Front shoulders,Side shoulders,Triceps
+Kettlebell press|k|overhead||Front shoulders,Side shoulders,Triceps
+Bottoms-up kettlebell press|k|overhead||Front shoulders,Side shoulders,Triceps
+Pike push-up|w|||Front shoulders,Side shoulders,Triceps,Chest
+Handstand push-up|w|||Front shoulders,Side shoulders,Triceps,Chest
+Band shoulder press|r|overhead||Front shoulders,Side shoulders,Triceps
+@Shoulders > Side raises
+Lateral raise machine|m|side delt||Side shoulders
+Standing lateral raise machine|m|side delt||Side shoulders
+Plate-loaded lateral raise|m|side delt||Side shoulders
+Cable lateral raise|c|side delt||Side shoulders
+Behind-the-back cable lateral raise|c|side delt||Side shoulders
+Dumbbell lateral raise|d|side delt db||Side shoulders
+Seated dumbbell lateral raise|d|side delt db||Side shoulders
+Leaning lateral raise|d|side delt db||Side shoulders
+Lying lateral raise|d|side delt db incline||Side shoulders
+Band lateral raise|r|side delt||Side shoulders
+Barbell upright row|b|||Side shoulders,Front shoulders,Traps,Biceps
+Cable upright row|c|||Side shoulders,Front shoulders,Traps,Biceps
+Dumbbell upright row|d|db||Side shoulders,Front shoulders,Traps,Biceps
+@Shoulders > Rear delts
+Rear delt fly machine|m|reverse pec deck flye||Rear shoulders,Upper back
+Cable rear delt fly|c|reverse flye||Rear shoulders,Upper back
+Cable rear delt row|c|||Rear shoulders,Upper back
+Face pull|c|rope||Rear shoulders,Upper back,Rotator cuff
+Dumbbell rear delt fly|d|reverse flye bent over db||Rear shoulders,Upper back
+Chest-supported rear delt fly|d|reverse flye incline db||Rear shoulders,Upper back
+Dumbbell rear delt row|d|db||Rear shoulders,Upper back
+Band pull-apart|r|||Rear shoulders,Upper back
+Band face pull|r|||Rear shoulders,Upper back,Rotator cuff
+@Shoulders > Front raises
+Dumbbell front raise|d|db||Front shoulders
+Barbell front raise|b|||Front shoulders
+Cable front raise|c|||Front shoulders
+Plate front raise|o|||Front shoulders
+@Shoulders > Rotator cuff
+Cable external rotation|c|||Rotator cuff
+Cable internal rotation|c|||Rotator cuff
+Dumbbell external rotation|d|db||Rotator cuff
+Band external rotation|r|||Rotator cuff
+Cuban press|d|db||Rotator cuff,Rear shoulders,Side shoulders
+@Arms > Biceps
+Biceps curl machine|m|bicep arm||Biceps
+Preacher curl machine|m|bicep||Biceps
+Plate-loaded biceps curl|m|bicep||Biceps
+Cable curl|c|bicep||Biceps
+Single-arm cable curl|c|bicep||Biceps
+Behind-the-body cable curl|c|bayesian bicep||Biceps
+High cable curl|c|bicep overhead||Biceps
+Rope hammer curl|c|bicep cable||Biceps,Forearms
+Cable preacher curl|c|bicep||Biceps
+Lying cable curl|c|bicep||Biceps
+Barbell curl|b|bicep||Biceps
+EZ-bar curl|b|bicep||Biceps
+EZ-bar preacher curl|b|bicep||Biceps
+Drag curl|b|bicep||Biceps
+Dumbbell curl|d|bicep db||Biceps
+Alternating dumbbell curl|d|bicep db||Biceps
+Seated dumbbell curl|d|bicep db||Biceps
+Incline dumbbell curl|d|bicep db||Biceps
+Hammer curl|d|bicep db||Biceps,Forearms
+Cross-body hammer curl|d|bicep db||Biceps,Forearms
+Concentration curl|d|bicep db||Biceps
+Dumbbell preacher curl|d|bicep db||Biceps
+Spider curl|d|bicep db||Biceps
+Zottman curl|d|bicep db||Biceps,Forearms
+Kettlebell curl|k|bicep||Biceps
+Ring curl|o|bicep trx suspension||Biceps
+Band curl|r|bicep||Biceps
+@Arms > Triceps
+Triceps extension machine|m|tricep||Triceps
+Seated dip machine|m|tricep press||Triceps,Chest,Front shoulders
+Plate-loaded seated dip|m|tricep press||Triceps,Chest,Front shoulders
+Assisted dip machine|m|tricep||Triceps,Chest,Front shoulders
+Triceps pushdown|c|tricep push down pressdown||Triceps
+Rope pushdown|c|tricep push down pressdown||Triceps
+V-bar pushdown|c|tricep push down pressdown||Triceps
+Reverse-grip pushdown|c|tricep push down pressdown||Triceps
+Single-arm pushdown|c|tricep push down pressdown||Triceps
+Overhead cable extension|c|tricep rope||Triceps
+Single-arm overhead cable extension|c|tricep||Triceps
+Cable triceps kickback|c|tricep||Triceps
+Close-grip bench press|b|tricep||Triceps,Chest,Front shoulders
+Smith machine close-grip press|s|tricep||Triceps,Chest,Front shoulders
+Skull crusher|b|tricep lying extension ez bar||Triceps
+JM press|b|tricep||Triceps,Chest,Front shoulders
+Dumbbell skull crusher|d|tricep lying extension db||Triceps
+Overhead dumbbell extension|d|tricep db||Triceps
+Single-arm overhead dumbbell extension|d|tricep db||Triceps
+Dumbbell kickback|d|tricep db||Triceps
+Tate press|d|tricep db||Triceps
+Triceps dip|w|tricep parallel bar||Triceps,Chest,Front shoulders
+Weighted dip|w|tricep parallel bar||Triceps,Chest,Front shoulders
+Ring dip|o|tricep||Triceps,Chest,Front shoulders
+Bench dip|w|tricep||Triceps,Chest,Front shoulders
+Diamond push-up|w|tricep press up||Triceps,Chest,Front shoulders
+Close-grip push-up|w|tricep press up||Triceps,Chest,Front shoulders
+Band pushdown|r|tricep push down||Triceps
+@Arms > Forearms
+Wrist curl|b|barbell||Forearms
+Reverse wrist curl|b|barbell||Forearms
+Behind-the-back wrist curl|b|||Forearms
+Dumbbell wrist curl|d|db||Forearms
+Cable wrist curl|c|||Forearms
+Reverse curl|b|barbell ez bar||Forearms,Biceps
+Reverse cable curl|c|||Forearms,Biceps
+Gripper machine|m|grip plate loaded||Forearms
+Hand gripper|o|grip||Forearms
+Wrist roller|o|||Forearms
+Plate pinch|o|grip|t|Forearms
+Dead hang|w|grip bar|t|Forearms,Lats
+@Legs > Quads
+Leg extension|m|||Quads
+Single-leg extension|m|one leg extension||Quads
+Plate-loaded leg extension|m|iso lateral||Quads
+Seated leg press|m|||Quads,Glutes
+45-degree leg press|m|plate loaded linear sled incline||Quads,Glutes
+Lying leg press|m|horizontal||Quads,Glutes
+Vertical leg press|m|||Quads,Glutes
+Single-leg press|m|one leg press||Quads,Glutes
+Hack squat machine|m|||Quads,Glutes
+Reverse hack squat|m|||Quads,Glutes
+Pendulum squat|m|||Quads,Glutes
+V-squat machine|m|||Quads,Glutes
+Reverse V-squat machine|m|||Quads,Glutes
+Squat press machine|m|super squat||Quads,Glutes
+Belt squat machine|m|||Quads,Glutes
+Glute squat machine|m|||Glutes,Quads
+Sissy squat bench|m|||Quads
+Smith machine squat|s|||Quads,Glutes
+Smith machine front squat|s|||Quads,Glutes,Upper back
+Smith machine split squat|s|bulgarian||Quads,Glutes,Hamstrings
+Smith machine lunge|s|||Quads,Glutes,Hamstrings
+Back squat|b|barbell||Quads,Glutes,Lower back
+Front squat|b|barbell||Quads,Glutes,Upper back
+Box squat|b|barbell||Quads,Glutes,Lower back
+Paused squat|b|barbell||Quads,Glutes,Lower back
+Safety bar squat|b|||Quads,Glutes,Lower back
+Zercher squat|b|barbell||Quads,Glutes,Lower back
+Overhead squat|b|barbell||Quads,Glutes,Front shoulders,Upper back
+Barbell hack squat|b|||Quads,Glutes
+Landmine squat|b|||Quads,Glutes
+Barbell split squat|b|||Quads,Glutes,Hamstrings
+Barbell lunge|b|||Quads,Glutes,Hamstrings
+Barbell step-up|b|||Quads,Glutes,Hamstrings
+Goblet squat|d|db kettlebell||Quads,Glutes
+Heel-elevated goblet squat|d|db||Quads,Glutes
+Dumbbell squat|d|db||Quads,Glutes
+Bulgarian split squat|d|db rear foot elevated||Quads,Glutes,Hamstrings
+Dumbbell split squat|d|db||Quads,Glutes,Hamstrings
+Dumbbell lunge|d|db||Quads,Glutes,Hamstrings
+Walking lunge|d|db||Quads,Glutes,Hamstrings
+Reverse lunge|d|db||Quads,Glutes,Hamstrings
+Lateral lunge|d|db side cossack||Quads,Glutes,Inner thighs
+Dumbbell step-up|d|db||Quads,Glutes,Hamstrings
+Kettlebell front squat|k|||Quads,Glutes,Upper back
+Cable squat|c|||Quads,Glutes
+Bodyweight squat|w|air||Quads,Glutes
+Bodyweight lunge|w|||Quads,Glutes,Hamstrings
+Step-up|w|||Quads,Glutes,Hamstrings
+Pistol squat|w|single leg||Quads,Glutes,Hamstrings
+Sissy squat|w|||Quads
+Jump squat|w|||Quads,Glutes,Calves
+Box jump|w|plyo||Quads,Glutes,Calves
+Wall sit|w||t|Quads,Glutes
+Band squat|r|||Quads,Glutes
+@Legs > Hamstrings
+Lying leg curl|m|prone hamstring||Hamstrings
+Seated leg curl|m|hamstring||Hamstrings
+Standing leg curl|m|hamstring||Hamstrings
+Kneeling leg curl|m|hamstring||Hamstrings
+Plate-loaded leg curl|m|iso lateral hamstring||Hamstrings
+Assisted Nordic curl machine|m|hamstring||Hamstrings
+Romanian deadlift|b|rdl barbell||Hamstrings,Glutes,Lower back
+Stiff-leg deadlift|b|straight barbell||Hamstrings,Glutes,Lower back
+Smith machine Romanian deadlift|s|rdl||Hamstrings,Glutes,Lower back
+Dumbbell Romanian deadlift|d|rdl db||Hamstrings,Glutes,Lower back
+Single-leg Romanian deadlift|d|rdl db||Hamstrings,Glutes,Lower back
+Kettlebell Romanian deadlift|k|rdl||Hamstrings,Glutes,Lower back
+Cable Romanian deadlift|c|rdl||Hamstrings,Glutes,Lower back
+Cable leg curl|c|hamstring||Hamstrings
+Glute-ham raise|w|ghd ghr||Hamstrings,Glutes
+Nordic curl|w|hamstring||Hamstrings
+Stability ball leg curl|o|hamstring swiss exercise||Hamstrings,Glutes
+Sliding leg curl|w|hamstring slider||Hamstrings,Glutes
+Band leg curl|r|hamstring||Hamstrings
+@Legs > Glutes
+Hip thrust machine|m|glute drive||Glutes,Hamstrings
+Plate-loaded hip thrust|m|glute drive||Glutes,Hamstrings
+Standing hip thrust machine|m|||Glutes,Hamstrings
+Glute bridge machine|m|||Glutes,Hamstrings
+Glute kickback machine|m|rear kick pendulum||Glutes
+Kneeling glute machine|m|isolator kickback||Glutes
+Glute press machine|m|||Glutes,Quads
+Multi-hip machine|m|4 way||Glutes,Outer thighs,Inner thighs,Hip flexors
+Step-up machine|m|||Glutes,Quads
+45-degree hip extension|w|back extension||Glutes,Hamstrings,Lower back
+Plate-loaded hip extension|m|45 degree||Glutes,Hamstrings,Lower back
+Barbell hip thrust|b|||Glutes,Hamstrings
+Barbell glute bridge|b|||Glutes,Hamstrings
+Smith machine hip thrust|s|||Glutes,Hamstrings
+Dumbbell hip thrust|d|db||Glutes,Hamstrings
+Single-leg hip thrust|w|||Glutes,Hamstrings
+Glute bridge|w|||Glutes,Hamstrings
+Single-leg glute bridge|w|||Glutes,Hamstrings
+Cable glute kickback|c|||Glutes
+Cable pull-through|c|||Glutes,Hamstrings
+Kettlebell swing|k|||Glutes,Hamstrings,Lower back
+Curtsy lunge|d|db||Glutes,Quads,Outer thighs,Inner thighs
+Frog pump|w|||Glutes
+Donkey kick|w|||Glutes
+Fire hydrant|w|||Glutes,Outer thighs
+Band glute bridge|r|||Glutes,Hamstrings
+@Legs > Inner and outer thighs
+Hip abduction machine|m|outer thigh abductor||Outer thighs,Glutes
+Hip adduction machine|m|inner thigh adductor||Inner thighs
+Standing hip abduction machine|m|outer thigh abductor||Outer thighs,Glutes
+Cable hip abduction|c|outer thigh abductor||Outer thighs,Glutes
+Cable hip adduction|c|inner thigh adductor||Inner thighs
+Band side walk|r|lateral monster abductor||Outer thighs,Glutes
+Clamshell|w|abductor||Outer thighs,Glutes
+Side-lying leg raise|w|abductor||Outer thighs,Glutes
+Copenhagen plank|w|adductor|t|Inner thighs,Obliques
+@Legs > Calves
+Standing calf raise machine|m|||Calves
+Seated calf raise machine|m|plate loaded soleus||Calves
+Calf press machine|m|extension||Calves
+Calf press on leg press|m|||Calves
+Donkey calf raise machine|m|||Calves
+Tibialis raise machine|m|shin tibia dorsi flexion||Shins
+Smith machine calf raise|s|||Calves
+Barbell calf raise|b|||Calves
+Dumbbell calf raise|d|db||Calves
+Single-leg calf raise|w|||Calves
+Bodyweight calf raise|w|||Calves
+Tibialis raise|w|shin||Shins
+@Core > Abs
+Ab crunch machine|m|abdominal||Abs
+Captain's chair leg raise|w|roman||Abs,Hip flexors
+Captain's chair knee raise|w|roman||Abs,Hip flexors
+Cable crunch|c|kneeling rope||Abs
+Decline sit-up|w|||Abs,Hip flexors
+Weighted decline sit-up|w|||Abs,Hip flexors
+Sit-up|w|||Abs,Hip flexors
+Weighted sit-up|w|||Abs,Hip flexors
+Crunch|w|||Abs
+Reverse crunch|w|||Abs
+Bicycle crunch|w|||Abs,Obliques
+Toe touch crunch|w|||Abs
+V-up|w|jackknife||Abs,Hip flexors
+Lying leg raise|w|||Abs,Hip flexors
+Hanging leg raise|w|||Abs,Hip flexors
+Hanging knee raise|w|||Abs,Hip flexors
+Toes to bar|w|||Abs,Hip flexors
+Ab wheel rollout|o|roller||Abs,Lats
+Barbell rollout|b|||Abs,Lats
+Stability ball crunch|o|swiss exercise||Abs
+GHD sit-up|w|||Abs,Hip flexors
+Dragon flag|w|||Abs,Hip flexors
+Flutter kicks|w||t|Abs,Hip flexors
+Mountain climber|w||t|Abs,Hip flexors
+Hollow hold|w||t|Abs
+L-sit|w||t|Abs,Hip flexors
+@Core > Obliques
+Torso rotation machine|m|rotary twist||Obliques,Abs
+Oblique crunch machine|m|||Obliques,Abs
+Cable woodchop|c|wood chop twist||Obliques,Abs
+Low-to-high cable woodchop|c|wood chop lift||Obliques,Abs
+Cable side bend|c|||Obliques,Abs
+Dumbbell side bend|d|db||Obliques,Abs
+Landmine rotation|b|180||Obliques,Abs
+Russian twist|w|||Obliques,Abs
+Heel touch|w|||Obliques,Abs
+Hanging oblique raise|w|||Obliques,Abs,Hip flexors
+Windshield wiper|w|||Obliques,Abs
+Side plank|w||t|Obliques,Abs
+@Core > Stability
+Plank|w||t|Abs,Obliques
+Weighted plank|w||t|Abs,Obliques
+Dead bug|w|||Abs,Hip flexors
+Bird dog|w|||Lower back,Glutes,Abs
+Pallof press|c|anti rotation||Obliques,Abs
+Stability ball stir the pot|o|swiss||Abs,Obliques
+Suitcase carry|d|db kettlebell walk|t|Obliques,Abs,Forearms,Traps
+@Full body > Olympic lifts
+Power clean|b|||Full body,Glutes,Quads,Hamstrings,Traps
+Hang clean|b|||Full body,Glutes,Quads,Hamstrings,Traps
+Clean|b|squat||Full body,Glutes,Quads,Hamstrings,Traps
+Clean pull|b|||Full body,Glutes,Quads,Hamstrings,Traps
+Clean and jerk|b|||Full body,Glutes,Quads,Hamstrings,Traps,Front shoulders
+Clean and press|b|||Full body,Glutes,Quads,Hamstrings,Traps,Front shoulders
+Push jerk|b|||Full body,Glutes,Quads,Hamstrings,Traps,Front shoulders
+Split jerk|b|||Full body,Glutes,Quads,Hamstrings,Traps,Front shoulders
+Snatch|b|||Full body,Glutes,Quads,Hamstrings,Traps,Front shoulders
+Power snatch|b|||Full body,Glutes,Quads,Hamstrings,Traps,Front shoulders
+Hang snatch|b|||Full body,Glutes,Quads,Hamstrings,Traps,Front shoulders
+High pull|b|||Full body,Glutes,Quads,Hamstrings,Traps
+Dumbbell snatch|d|db||Full body,Glutes,Quads,Hamstrings,Traps,Front shoulders
+@Full body > Kettlebell
+Kettlebell clean|k|||Full body,Glutes,Hamstrings,Front shoulders
+Kettlebell clean and press|k|||Full body,Glutes,Hamstrings,Front shoulders,Triceps
+Kettlebell snatch|k|||Full body,Glutes,Hamstrings,Front shoulders
+Kettlebell thruster|k|||Full body,Quads,Glutes,Front shoulders,Triceps
+Turkish get-up|k|||Full body,Front shoulders,Abs,Glutes
+Kettlebell windmill|k|||Full body,Obliques,Hamstrings,Glutes,Front shoulders
+Kettlebell halo|k|||Front shoulders,Side shoulders,Rear shoulders,Abs
+@Full body > Power and carries
+Barbell thruster|b|||Full body,Quads,Glutes,Front shoulders,Triceps
+Dumbbell thruster|d|db||Full body,Quads,Glutes,Front shoulders,Triceps
+Jammer press machine|m|ground base||Full body,Front shoulders,Chest,Triceps,Quads
+Wall ball|o|medicine||Full body,Quads,Glutes,Front shoulders,Triceps
+Medicine ball slam|o|slam||Full body,Abs,Lats
+Burpee|w|||Full body,Chest,Quads,Abs
+Farmer's carry|d|walk farmers|t|Full body,Forearms,Traps,Abs
+Trap bar carry|b|walk hex|t|Full body,Forearms,Traps,Abs
+Overhead carry|d|walk|t|Full body,Front shoulders,Abs
+Sandbag carry|o|walk|t|Full body,Forearms,Traps,Abs
+Yoke carry|o|walk|t|Full body,Forearms,Traps,Abs
+Sled push|o|prowler|t|Full body,Quads,Glutes,Calves
+Sled pull|o|drag|t|Full body,Quads,Hamstrings,Glutes
+Battle ropes|o||t|Full body,Front shoulders,Forearms,Abs
+Bear crawl|w||t|Full body,Abs,Front shoulders,Quads
+Tire flip|o|||Full body,Glutes,Quads,Upper back
+Rope climb|w|||Full body,Lats,Biceps,Forearms
+@Cardio > Machines
+Treadmill run|m|jog||Cardio,Quads,Hamstrings,Calves
+Treadmill walk|m|||Cardio,Glutes,Quads,Hamstrings,Calves
+Incline treadmill walk|m|||Cardio,Glutes,Quads,Hamstrings,Calves
+Curved treadmill|m|manual||Cardio,Quads,Hamstrings,Calves
+Elliptical|m|cross trainer||Cardio,Quads,Glutes
+Arc trainer|m|||Cardio,Quads,Glutes
+Stair climber|m|stairmaster stepmill steps||Cardio,Quads,Glutes,Calves
+Stepper|m|||Cardio,Quads,Glutes,Calves
+Upright bike|m|stationary exercise cycle||Cardio,Quads,Hamstrings,Glutes,Calves
+Recumbent bike|m|stationary exercise cycle||Cardio,Quads,Hamstrings,Glutes,Calves
+Spin bike|m|indoor cycling stationary||Cardio,Quads,Hamstrings,Glutes,Calves
+Air bike|m|assault airdyne fan||Cardio,Quads,Front shoulders,Chest,Upper back,Triceps
+Rowing machine|m|rower erg||Cardio,Upper back,Lats,Quads,Hamstrings,Glutes
+Ski machine|m|erg||Cardio,Lats,Triceps,Abs
+Vertical climber|m|versaclimber||Cardio,Quads,Lats
+Ladder climber|m|jacobs ladder||Cardio,Quads,Glutes,Calves
+Arm bike|m|ergometer||Cardio,Front shoulders,Biceps,Triceps
+@Cardio > Without a machine
+Outdoor run|w|jog||Cardio,Quads,Hamstrings,Calves
+Outdoor walk|w|||Cardio,Glutes,Quads,Hamstrings,Calves
+Sprints|w|run||Cardio,Quads,Hamstrings,Calves
+Hike|w|||Cardio,Glutes,Quads,Hamstrings,Calves
+Weighted walk|o|ruck rucking||Cardio,Glutes,Quads,Hamstrings,Calves
+Outdoor cycling|o|bike||Cardio,Quads,Hamstrings,Glutes,Calves
+Swimming|w|||Cardio,Lats,Front shoulders,Triceps,Abs,Quads
+Jump rope|o|skipping||Cardio,Calves
+Heavy bag|o|boxing punching||Cardio,Front shoulders,Obliques
+Shadow boxing|w|||Cardio,Front shoulders,Obliques
+Jumping jacks|w|||Cardio,Calves
+High knees|w|||Cardio,Hip flexors,Quads
